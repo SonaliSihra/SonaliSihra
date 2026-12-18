@@ -5,8 +5,8 @@
 
   <p>
     <a href="https://github.com/SonaliSihra"><img src="https://img.shields.io/badge/GitHub-SonaliSihra-181717?style=flat-square&logo=github" alt="GitHub" /></a>
-    <a href="https://www.linkedin.com/in/sonali-sihra"><img src="https://img.shields.io/badge/LinkedIn-Connect-0A66C2?style=flat-square&logo=linkedin" alt="LinkedIn" /></a>
-    <img src="https://img.shields.io/badge/Location-New%20Delhi%2C%20India-FF6F00?style=flat-square" alt="Location" />
+    <a href="https://in.linkedin.com/in/sonali-kaur-sihra"><img src="https://img.shields.io/badge/LinkedIn-Connect-0A66C2?style=flat-square&logo=linkedin" alt="LinkedIn" /></a>
+    <img src="https://img.shields.io/badge/Location-%20India-FF6F00?style=flat-square" alt="Location" />
   </p>
 </div>
 
@@ -25,22 +25,13 @@
 
 <p>
   <img src="https://img.shields.io/badge/Java-ED8B00?style=for-the-badge&logo=openjdk&logoColor=white" alt="Java" />
-  <img src="https://img.shields.io/badge/Selenium-43B02A?style=for-the-badge&logo=selenium&logoColor=white" alt="Selenium" />
+  <img src="https://img.shields.io/badge/Playwright-2EAD33?style=for-the-badge&logo=testinglibrary&logoColor=white" alt="Playwright" />
   <img src="https://img.shields.io/badge/REST%20Assured-25A162?style=for-the-badge&logo=postman&logoColor=white" alt="REST Assured" />
   <img src="https://img.shields.io/badge/API%20Automation-005571?style=for-the-badge&logo=swagger&logoColor=white" alt="API Automation" />
   <img src="https://img.shields.io/badge/Jira-0052CC?style=for-the-badge&logo=jira&logoColor=white" alt="Jira" />
   <img src="https://img.shields.io/badge/Google%20Cloud-4285F4?style=for-the-badge&logo=googlecloud&logoColor=white" alt="Google Cloud" />
   <img src="https://img.shields.io/badge/Git-F05032?style=for-the-badge&logo=git&logoColor=white" alt="Git" />
 </p>
-
----
-
-### GitHub Activity
-
-<div align="center">
-  <img height="165" src="https://github-readme-stats.vercel.app/api?username=SonaliSihra&show_icons=true&theme=tokyonight&hide_border=true" alt="Sonali's GitHub Stats" />
-  <img height="165" src="https://github-readme-stats.vercel.app/api/top-langs/?username=SonaliSihra&layout=compact&theme=tokyonight&hide_border=true" alt="Top Languages" />
-</div>
 
 ---
 
